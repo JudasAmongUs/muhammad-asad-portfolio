@@ -3,343 +3,629 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Muhammad Asad — Technical Partner for DTC Brands</title>
-  <meta name="description" content="Technical partner for DTC brands. Shopify Plus, CheckoutChamp, funnels, subscriptions, tracking, integrations and CRO." />
-  <meta name="theme-color" content="#f3f0e8" />
-  <meta property="og:title" content="Muhammad Asad — Technical Partner for DTC Brands" />
-  <meta property="og:description" content="Shopify Plus, CheckoutChamp, funnels, subscriptions, tracking and CRO — built as one connected commerce system." />
+  <title>Muhammad Asad: funnel developer for DTC brands</title>
+  <meta name="description" content="Shopify Plus and CheckoutChamp developer for DTC brands. This page is built like the funnels I build: ad, landing page, proof, cart, checkout, upsell, thank you." />
+  <meta name="theme-color" content="#090a07" />
+  <meta property="og:title" content="Muhammad Asad: funnel developer for DTC brands" />
+  <meta property="og:description" content="Checkout, upsells, subscriptions and tracking. A portfolio built as a funnel." />
   <meta property="og:type" content="website" />
-  <meta name="twitter:card" content="summary_large_image" />
   <link rel="icon" href="./assets/icons/favicon.svg" type="image/svg+xml" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&family=Geist+Mono:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
-  <link rel="stylesheet" href="./css/base.css" />
-  <link rel="stylesheet" href="./css/layout.css" />
-  <link rel="stylesheet" href="./css/components.css" />
-  <link rel="stylesheet" href="./css/animations.css" />
-  <link rel="stylesheet" href="./css/responsive.css" />
+  <link rel="stylesheet" href="./css/site.css" />
+  <script>document.documentElement.className += ' js';</script>
 </head>
 <body>
-  <header class="site-header" data-header>
-    <a class="wordmark" href="#top" aria-label="Muhammad Asad home">MUHAMMAD ASAD</a>
+  <a class="skip" href="#landing">Skip the ad</a>
 
-    <nav class="site-nav" aria-label="Primary navigation">
-      <a href="#work">Work</a>
-      <a href="#expertise">Expertise</a>
-      <a href="#about">About</a>
+  <!-- HEADER: wordmark, funnel step tracker, cart -->
+  <header class="bar" data-bar>
+    <a class="bar__mark" href="#ad" aria-label="Muhammad Asad, back to the top">
+      <span class="bar__logo" aria-hidden="true">MA</span>
+      <span class="bar__name">Muhammad Asad</span>
+    </a>
+
+    <p class="bar__now" aria-hidden="true"><b data-now-no>01</b><i>/07</i> <span data-now-name>Ad</span></p>
+
+    <nav class="track" aria-label="Funnel steps">
+      <ol>
+        <li class="is-cur"><a href="#ad"><i></i><span>Ad</span></a></li>
+        <li><a href="#landing"><i></i><span>Landing</span></a></li>
+        <li><a href="#proof"><i></i><span>Proof</span></a></li>
+        <li><a href="#cart"><i></i><span>Cart</span></a></li>
+        <li><a href="#checkout"><i></i><span>Checkout</span></a></li>
+        <li><a href="#upsell"><i></i><span>Upsell</span></a></li>
+        <li><a href="#thanks"><i></i><span>Thank you</span></a></li>
+      </ol>
     </nav>
 
-    <a class="header-cta" href="#contact">Let's work together <span>↗</span></a>
+    <a class="bar__cart" href="#cart" data-cartbtn aria-label="Your order">
+      <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M6 8h12l-1 12H7L6 8Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+      <span class="bar__cartlabel">Order</span>
+      <b data-count>0</b>
+    </a>
   </header>
 
-  <main id="top">
-    <!-- HERO -->
-    <section class="hero">
-      <div class="hero__texture" aria-hidden="true"></div>
-      <div class="container hero__grid">
-        <div class="hero__copy">
-          <p class="kicker">ECOMMERCE DEVELOPMENT · BEAUTY · WELLNESS · DTC</p>
-          <h1>I build the systems behind <em>brands that scale.</em></h1>
-          <p class="hero__intro">
-            Shopify Plus, CheckoutChamp, funnels, subscriptions, tracking and CRO — built as one connected commerce system, not a pile of disconnected tools.
-          </p>
-          <div class="hero__actions">
-            <a class="button button--ink" href="#contact">Let's work together <span>↗</span></a>
-            <a class="quiet-link" href="#work">Explore selected work <span>↓</span></a>
-          </div>
+  <main class="canvas">
 
-          <div class="hero__proof">
-            <div><strong>3+</strong><span>years in ecommerce</span></div>
-            <div><strong>8–9 figure</strong><span>DTC brand experience</span></div>
-            <div><strong>Global</strong><span>remote collaboration</span></div>
-          </div>
+    <!-- ============ 01 AD ============ -->
+    <section class="step step--ad" id="ad" data-name="Ad">
+      <p class="step__tab"><b>01</b><span>Ad</span><i>the thing that brought you here</i></p>
+      <div class="step__page ad">
+        <div class="ad__glow" aria-hidden="true"></div>
+
+        <div class="ad__head">
+          <img class="ad__avatar" src="./assets/images/profile/muhammad-asad.jpg" alt="" width="44" height="44" />
+          <p class="ad__who"><b>Muhammad Asad</b><span>Ad <i>·</i> written by the developer</span></p>
+          <p class="ad__mgr" aria-hidden="true"><span>Campaign <b>Portfolio</b></span><span>Ad set <b>DTC founders</b></span><span>Objective <b>One reply</b></span></p>
         </div>
 
-        <div class="hero-collage" data-collage>
-          <div class="collage-shape collage-shape--sage" aria-hidden="true"></div>
-          <div class="collage-shape collage-shape--blush" aria-hidden="true"></div>
+        <h1 class="ad__hook" data-hook>
+          <span class="row"><span class="ln"><span>I build</span></span> <span class="ln"><span>the part</span></span></span>
+          <span class="row"><span class="ln"><span>that takes</span></span> <span class="ln"><span>the <em>money.</em></span></span></span>
+        </h1>
 
-          <figure class="collage-frame collage-frame--desktop" data-depth="0.22">
-            <div class="browser-bar"><span></span><span></span><span></span><small>LEGACARE / SHOPIFY PLUS</small></div>
-            <img src="./assets/images/projects/legacare/legacare-cart-desktop.png" alt="Legacare Shopify storefront and cart experience" fetchpriority="high" />
-          </figure>
-
-          <figure class="collage-frame collage-frame--mobile" data-depth="0.46">
-            <img src="./assets/images/projects/parmint/parmint-offer-mobile.png" alt="Parmint mobile subscription offer interface" fetchpriority="high" />
-          </figure>
-
-          <figure class="collage-frame collage-frame--map" data-depth="0.12">
-            <img src="./assets/images/projects/legacare/legacare-funnel-map.png" alt="Legacare funnel architecture" />
-          </figure>
-
-          <div class="collage-note collage-note--top" data-depth="0.33">
-            <span>FULL JOURNEY</span>
-            <strong>Storefront → checkout → retention</strong>
+        <div class="ad__body">
+          <div class="ad__copy">
+            <p class="ad__primary">Checkout, upsells, subscriptions and tracking for DTC brands, on Shopify Plus and CheckoutChamp.</p>
+            <p class="ad__plain"><b>This page is a funnel.</b> I built it the way I build them for clients. This screen is the ad. Keep scrolling and you get the landing page, the proof, a cart, a checkout, an upsell and a thank-you page.</p>
           </div>
 
-          <div class="collage-stamp" data-depth="0.54">
-            <span>DTC</span><small>BUILD / FIX / SCALE</small>
+          <ol class="mini" aria-label="The seven steps of this page">
+            <li class="on"><i></i><span>Ad</span></li>
+            <li><i></i><span>Landing</span></li>
+            <li><i></i><span>Proof</span></li>
+            <li><i></i><span>Cart</span></li>
+            <li><i></i><span>Checkout</span></li>
+            <li><i></i><span>Upsell</span></li>
+            <li><i></i><span>Thanks</span></li>
+          </ol>
+        </div>
+
+        <div class="ad__cta">
+          <p><small>Funnel developer · Remote · Any time zone</small><b>Fixed prices from $295</b></p>
+          <a class="btn btn--acid" href="#landing">Click through <span aria-hidden="true">↓</span></a>
+        </div>
+
+        <div class="tape" aria-hidden="true">
+          <div class="tape__run">
+            <span>Ad</span><span>Landing page</span><span>Proof</span><span>Cart</span><span>Checkout</span><span>Upsell</span><span>Thank you</span>
+            <span>Ad</span><span>Landing page</span><span>Proof</span><span>Cart</span><span>Checkout</span><span>Upsell</span><span>Thank you</span>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- BRAND RAIL -->
-    <section class="brand-rail" aria-label="Selected brands">
-      <div class="container brand-rail__inner">
-        <p>Selected brands I've worked with</p>
-        <div class="brand-rail__names">
-          <span>LEGACARE</span><i>✦</i><span>PARMINT</span><i>✦</i><span>MYDERMADREAM</span><i>✦</i><span>PURELIA</span><i>✦</i><span>PELSBARN</span>
+    <div class="wire" data-wire aria-hidden="true"><i></i><span>click</span></div>
+
+    <!-- ============ 02 LANDING PAGE ============ -->
+    <section class="step step--lp" id="landing" data-name="Landing">
+      <p class="step__tab"><b>02</b><span>Landing page</span><i>who you clicked on</i></p>
+      <div class="step__page lp">
+
+        <div class="lp__hero">
+          <div class="lp__copy">
+            <p class="eyebrow rv"><i class="dot"></i>Full-time availability, fast delivery, any time zone</p>
+            <h2 class="h-xl rv">Shopify Plus and CheckoutChamp developer for <em>DTC brands.</em></h2>
+            <p class="lead rv">I build and fix the parts that take the money: checkout, upsells, subscriptions and tracking.</p>
+            <div class="lp__actions rv">
+              <a class="btn btn--acid" href="#cart">See fixed prices <span aria-hidden="true">↓</span></a>
+              <a class="btn btn--ghost" href="#proof">See the proof first</a>
+            </div>
+            <ul class="lp__ticks rv">
+              <li>3+ years in ecommerce</li>
+              <li>8 to 9 figure DTC brand experience</li>
+              <li>Remote, working globally</li>
+            </ul>
+          </div>
+
+          <figure class="lp__portrait rv">
+            <img src="./assets/images/profile/muhammad-asad.jpg" alt="Muhammad Asad" width="720" height="900" />
+            <figcaption><b>Muhammad Asad</b><span>Remote · Any time zone</span></figcaption>
+            <span class="lp__stamp" aria-hidden="true">Build<br>Fix<br>Scale</span>
+          </figure>
+        </div>
+
+        <div class="stats">
+          <div class="stat glow rv"><strong data-countup="20" data-prefix="$" data-suffix="M">$20M</strong><span>first-year sales, one beauty brand</span></div>
+          <div class="stat glow rv"><strong data-countup="280000">280,000</strong><span>orders in that same year</span></div>
+          <div class="stat glow rv"><strong data-countup="129">129</strong><span>free-gift-only orders caught by one cart guard</span></div>
+          <div class="stat glow rv"><strong data-countup="18">18</strong><span>pages in one funnel audit</span></div>
+        </div>
+
+        <div class="brands rv" aria-label="Selected brands I've worked with">
+          <p>Selected brands I've worked with</p>
+          <ul>
+            <li>Legacare</li><li>Parmint</li><li>MyDermaDream</li><li>Purelia</li><li>Pelsbarn</li>
+          </ul>
+        </div>
+
+        <div class="lp__what">
+          <div class="lp__whathead rv">
+            <p class="kicker">What I do</p>
+            <h3 class="h-lg">Useful where ecommerce gets <em>messy.</em></h3>
+            <p class="muted">I work across the parts of ecommerce that usually end up split between several developers, apps and agencies.</p>
+          </div>
+          <div class="feats">
+            <article class="feat glow rv"><span>01</span><h4>Storefront and frontend</h4><p>Responsive Shopify, Shopify Plus and custom funnel interfaces built around conversion.</p></article>
+            <article class="feat glow rv"><span>02</span><h4>CheckoutChamp and subscriptions</h4><p>Checkouts, order flows, upsells, rebills, portals, scripts and custom product logic.</p></article>
+            <article class="feat glow rv"><span>03</span><h4>Tracking and attribution</h4><p>Pixels, postbacks, server-side events, Everflow, Google Ads and debugging data discrepancies.</p></article>
+            <article class="feat glow rv"><span>04</span><h4>Integrations and retention</h4><p>Klaviyo, Attentive, SMTP, CRM, affiliate platforms and the glue between them.</p></article>
+          </div>
+        </div>
+
+        <div class="lp__about">
+          <blockquote class="rule rv">
+            <p>Don't overcomplicate the solution. <em>Build what works.</em></p>
+            <footer>The rule I work by</footer>
+          </blockquote>
+          <div class="lp__bio rv">
+            <p>For the past three years I've worked across the technical side of DTC ecommerce: storefronts, funnels, checkout systems, subscriptions, integrations and tracking infrastructure.</p>
+            <p>I work independently for most projects and occasionally collaborate with my brother when a larger build needs additional development capacity.</p>
+            <p class="kicker">What I work in</p>
+            <ul class="chips">
+              <li>Shopify Plus</li><li>CheckoutChamp</li><li>Funnelish</li><li>Replo</li><li>NETZ</li><li>Klaviyo</li><li>Attentive</li><li>Everflow</li><li>Converge</li><li>Triple Whale</li><li>Pixels and postbacks</li><li>Server-side events</li>
+            </ul>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- JOURNEY -->
-    <section class="journey section--dark" id="expertise">
-      <div class="container">
-        <div class="journey__heading reveal">
-          <p class="kicker kicker--light">THE CUSTOMER JOURNEY / END TO END</p>
-          <h2>From first click to <em>repeat order.</em></h2>
-          <p>I work across the parts of ecommerce that usually end up split between several developers, apps and agencies.</p>
+    <div class="wire" data-wire aria-hidden="true"><i></i><span>wants proof</span></div>
+
+    <!-- ============ 03 PRODUCT / PROOF ============ -->
+    <section class="step step--proof" id="proof" data-name="Proof">
+      <p class="step__tab"><b>03</b><span>Product pages</span><i>the work, as products</i></p>
+      <div class="step__page proof">
+
+        <div class="sec-head rv">
+          <p class="kicker">Collection · 5 builds</p>
+          <h2 class="h-xl">Real storefronts. Real funnels. <em>Real infrastructure.</em></h2>
+          <p class="muted">Each build below is laid out like a product page: pictures first, then what is in the box. The screenshots and funnel maps are from the actual work.</p>
         </div>
 
-        <div class="journey-track reveal" aria-label="Ecommerce customer journey">
-          <div class="journey-step"><small>01</small><strong>AD</strong><span>Acquisition</span></div>
-          <div class="journey-arrow">→</div>
-          <div class="journey-step"><small>02</small><strong>LP / PDP</strong><span>Offer & CRO</span></div>
-          <div class="journey-arrow">→</div>
-          <div class="journey-step"><small>03</small><strong>CART</strong><span>Merchandising</span></div>
-          <div class="journey-arrow">→</div>
-          <div class="journey-step journey-step--accent"><small>04</small><strong>CHECKOUT</strong><span>Shopify / CC</span></div>
-          <div class="journey-arrow">→</div>
-          <div class="journey-step"><small>05</small><strong>UPSELL</strong><span>AOV</span></div>
-          <div class="journey-arrow">→</div>
-          <div class="journey-step"><small>06</small><strong>SUBSCRIPTION</strong><span>LTV</span></div>
-          <div class="journey-arrow">→</div>
-          <div class="journey-step"><small>07</small><strong>RETENTION</strong><span>Klaviyo / SMS</span></div>
-          <div class="journey-arrow">→</div>
-          <div class="journey-step"><small>08</small><strong>ATTRIBUTION</strong><span>Tracking</span></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- WORK INTRO -->
-    <section class="work-intro" id="work">
-      <div class="container work-intro__grid reveal">
-        <p class="kicker">SELECTED WORK / 01—05</p>
-        <h2>Real storefronts. Real funnels. <em>Real infrastructure.</em></h2>
-        <p class="work-intro__aside">Different brands need different systems, so the work shouldn't all look like the same portfolio card.</p>
-      </div>
-    </section>
-
-    <!-- LEGACARE -->
-    <section class="case case--legacare">
-      <div class="container">
-        <div class="case__header reveal">
-          <div>
-            <p class="case__number">01 / FEATURED</p>
-            <h3>Legacare</h3>
+        <!-- PDP 1: Legacare -->
+        <article class="pdp rv" data-pdp>
+          <div class="pdp__gallery">
+            <a class="pdp__stage" href="./assets/images/projects/legacare/legacare-cart-desktop.png" target="_blank" rel="noopener" data-stage>
+              <span class="chrome" aria-hidden="true"><i></i><i></i><i></i><b>legacare.com</b></span>
+              <img src="./assets/images/projects/legacare/legacare-cart-desktop.png" alt="Legacare desktop Shopify storefront and cart drawer" width="2047" height="923" />
+            </a>
+            <div class="pdp__thumbs">
+              <a href="./assets/images/projects/legacare/legacare-cart-desktop.png" aria-current="true" data-alt="Legacare desktop Shopify storefront and cart drawer"><img src="./assets/images/projects/legacare/legacare-cart-desktop.png" alt="Storefront and cart drawer" loading="lazy" /></a>
+              <a href="./assets/images/projects/legacare/legacare-offer-mobile.png" data-alt="Legacare mobile product offer selector"><img src="./assets/images/projects/legacare/legacare-offer-mobile.png" alt="Mobile offer selector" loading="lazy" /></a>
+              <a href="./assets/images/projects/legacare/legacare-funnel-map.png" data-alt="Legacare funnel and checkout architecture"><img src="./assets/images/projects/legacare/legacare-funnel-map.png" alt="Funnel map" loading="lazy" /></a>
+            </div>
           </div>
-          <div class="case__meta">
-            <span>SHOPIFY PLUS</span><span>CHECKOUTCHAMP</span><span>CUSTOM COMMERCE</span><span>TRACKING</span>
+          <div class="pdp__info">
+            <p class="sku">Build 01 · Featured</p>
+            <h3 class="pdp__name">Legacare</h3>
+            <ul class="tags"><li>Shopify Plus</li><li>CheckoutChamp</li><li>Custom commerce</li><li>Tracking</li></ul>
+            <p class="pdp__desc">Full ecommerce work across the Shopify storefront and the CheckoutChamp side.</p>
+            <dl class="box">
+              <dt>In the box</dt>
+              <dd>
+                <ul class="inbox">
+                  <li>Rebrand</li>
+                  <li>Custom purchasing logic</li>
+                  <li>Checkout implementation</li>
+                  <li>Integrations</li>
+                  <li>Tracking</li>
+                </ul>
+              </dd>
+              <dt>Commerce logic</dt>
+              <dd>Bundles, gifting, subscriptions and custom purchase paths.</dd>
+              <dt>Why it matters</dt>
+              <dd>The frontend is only one layer. The store, checkout, offers and tracking behave like one commerce system.</dd>
+            </dl>
+            <div class="pdp__buy">
+              <a class="btn btn--line" href="http://legacare.com/" target="_blank" rel="noopener">Visit live site <span aria-hidden="true">↗</span></a>
+              <a class="btn btn--text" href="#cart">Want one like it? See prices <span aria-hidden="true">↓</span></a>
+            </div>
           </div>
-          <p>Full ecommerce work across the Shopify storefront and CheckoutChamp side — rebrand, custom purchasing logic, checkout implementation, integrations and tracking.</p>
-        </div>
-
-        <div class="legacare-stage reveal">
-          <figure class="legacare-stage__desktop">
-            <div class="browser-bar browser-bar--light"><span></span><span></span><span></span><small>LEGACARE.COM</small></div>
-            <img src="./assets/images/projects/legacare/legacare-cart-desktop.png" alt="Legacare desktop Shopify storefront and cart drawer" loading="lazy" />
-          </figure>
-          <figure class="legacare-stage__mobile">
-            <img src="./assets/images/projects/legacare/legacare-offer-mobile.png" alt="Legacare mobile product offer selector" loading="lazy" />
-          </figure>
-          <div class="case-note">
-            <small>COMMERCE LOGIC</small>
-            <strong>Bundles, gifting, subscriptions & custom purchase paths</strong>
-          </div>
-        </div>
-
-        <div class="architecture-row reveal">
-          <div class="architecture-copy">
-            <p class="kicker">BEYOND THE STOREFRONT</p>
-            <h4>The frontend is only one layer.</h4>
-            <p>I worked across the customer journey so the store, checkout, offers and tracking behave like one commerce system.</p>
-            <a href="http://legacare.com/" target="_blank" rel="noopener">Visit live site ↗</a>
-          </div>
-          <figure class="architecture-image">
-            <img src="./assets/images/projects/legacare/legacare-funnel-map.png" alt="Legacare funnel and checkout architecture" loading="lazy" />
-          </figure>
-        </div>
-      </div>
-    </section>
-
-    <!-- PARMINT -->
-    <section class="case case--parmint">
-      <div class="container">
-        <div class="case__header case__header--light reveal">
-          <div>
-            <p class="case__number">02 / END-TO-END BUILD</p>
-            <h3>Parmint</h3>
-          </div>
-          <div class="case__meta">
-            <span>CHECKOUTCHAMP</span><span>SUBSCRIPTIONS</span><span>KLAVIYO</span><span>ATTENTIVE</span><span>ATTRIBUTION</span>
-          </div>
-          <p>A complete CheckoutChamp ecosystem built from the ground up — funnels, subscriptions, rebills, customer flows, CRM, messaging, ads and server-side integrations.</p>
-        </div>
-
-        <div class="parmint-mosaic reveal">
-          <figure class="parmint-mosaic__main">
-            <img src="./assets/images/projects/parmint/parmint-gamified-popup.png" alt="Parmint gamified ecommerce popup on product page" loading="lazy" />
-          </figure>
-          <figure class="parmint-mosaic__mobile">
-            <img src="./assets/images/projects/parmint/parmint-offer-mobile.png" alt="Parmint subscription offer selector on mobile" loading="lazy" />
-          </figure>
-          <figure class="parmint-mosaic__integrations">
-            <figcaption>CONNECTED STACK</figcaption>
-            <img src="./assets/images/projects/parmint/parmint-integrations.png" alt="Parmint active ecommerce integrations" loading="lazy" />
-          </figure>
-          <div class="parmint-proof">
-            <span>INFRASTRUCTURE SUPPORTING</span>
-            <strong>millions in monthly ecommerce revenue.</strong>
-          </div>
-        </div>
-
-        <div class="parmint-system reveal">
-          <div class="parmint-system__copy">
-            <p class="kicker kicker--light">ONE OWNER / MANY MOVING PARTS</p>
-            <h4>Built without the handoff maze.</h4>
-            <p>CheckoutChamp, subscriptions, Klaviyo, Attentive, Triple Whale, AppLovin, SMTP, webhook flows and the frontend experience — handled as one implementation.</p>
-            <a href="https://try.parmint.com/" target="_blank" rel="noopener">Visit live funnel ↗</a>
-          </div>
-          <figure><img src="./assets/images/projects/parmint/parmint-funnel-map.png" alt="Parmint funnel architecture" loading="lazy" /></figure>
-        </div>
-      </div>
-    </section>
-
-    <!-- OTHER WORK -->
-    <section class="other-work">
-      <div class="container">
-        <div class="other-work__heading reveal">
-          <p class="kicker">MORE OF THE WORK</p>
-          <h2>Different problems. <em>Different shapes.</em></h2>
-        </div>
-
-        <article class="story story--mdd reveal">
-          <div class="story__copy">
-            <p class="case__number">03 / AFFILIATE INFRASTRUCTURE</p>
-            <h3>MyDermaDream</h3>
-            <p>Affiliate funnel management, landing pages, checkouts, upsells, Everflow attribution and Converge tracking across acquisition campaigns.</p>
-            <a href="https://www.mydermadream.com/" target="_blank" rel="noopener">Visit live site ↗</a>
-          </div>
-          <figure class="story__wide-image"><img src="./assets/images/projects/mydermadream/mdd-funnel-map.png" alt="MyDermaDream affiliate funnel map" loading="lazy" /></figure>
         </article>
 
-        <article class="story story--purelia reveal">
-          <div class="purelia-copy">
-            <p class="case__number">04 / JFM VENTURES</p>
-            <h3>Purelia</h3>
-            <p>Shopify store management, funnel development and ongoing CRO experimentation for JFM Ventures, with current focus on Purelia.</p>
-            <a href="https://officialpurelia.com/" target="_blank" rel="noopener">Visit live site ↗</a>
+        <!-- PDP 2: Parmint -->
+        <article class="pdp pdp--flip rv" data-pdp>
+          <div class="pdp__gallery">
+            <a class="pdp__stage" href="./assets/images/projects/parmint/parmint-gamified-popup.png" target="_blank" rel="noopener" data-stage>
+              <span class="chrome" aria-hidden="true"><i></i><i></i><i></i><b>try.parmint.com</b></span>
+              <img src="./assets/images/projects/parmint/parmint-gamified-popup.png" alt="Parmint gamified ecommerce popup on product page" width="1476" height="1245" loading="lazy" />
+            </a>
+            <div class="pdp__thumbs">
+              <a href="./assets/images/projects/parmint/parmint-gamified-popup.png" aria-current="true" data-alt="Parmint gamified ecommerce popup on product page"><img src="./assets/images/projects/parmint/parmint-gamified-popup.png" alt="Gamified popup" loading="lazy" /></a>
+              <a href="./assets/images/projects/parmint/parmint-offer-mobile.png" data-alt="Parmint subscription offer selector on mobile"><img src="./assets/images/projects/parmint/parmint-offer-mobile.png" alt="Mobile subscription offer" loading="lazy" /></a>
+              <a href="./assets/images/projects/parmint/parmint-integrations.png" data-alt="Parmint active ecommerce integrations"><img src="./assets/images/projects/parmint/parmint-integrations.png" alt="Connected stack" loading="lazy" /></a>
+              <a href="./assets/images/projects/parmint/parmint-funnel-map.png" data-alt="Parmint funnel architecture"><img src="./assets/images/projects/parmint/parmint-funnel-map.png" alt="Funnel map" loading="lazy" /></a>
+            </div>
           </div>
-          <figure class="purelia-dashboard">
-            <figcaption><span>OPERATING AT SCALE</span><span>PERFORMANCE CONTEXT</span></figcaption>
-            <img src="./assets/images/projects/purelia/purelia-performance-dashboard.png" alt="Ecommerce performance dashboard showing traffic, orders and revenue" loading="lazy" />
-          </figure>
-          <figure class="purelia-map">
-            <figcaption><span>FUNNEL ARCHITECTURE</span><span>Acquisition → checkout → upsells</span></figcaption>
-            <img src="./assets/images/projects/purelia/purelia-funnel-map.png" alt="Purelia funnel map" loading="lazy" />
-          </figure>
+          <div class="pdp__info">
+            <p class="sku">Build 02 · End-to-end build</p>
+            <h3 class="pdp__name">Parmint</h3>
+            <ul class="tags"><li>CheckoutChamp</li><li>Subscriptions</li><li>Klaviyo</li><li>Attentive</li><li>Attribution</li></ul>
+            <p class="pdp__desc">A complete CheckoutChamp ecosystem built from the ground up.</p>
+            <p class="pdp__result"><small>Result</small>Infrastructure supporting <b>millions in monthly ecommerce revenue.</b></p>
+            <dl class="box">
+              <dt>In the box</dt>
+              <dd>
+                <ul class="inbox">
+                  <li>Funnels</li>
+                  <li>Subscriptions and rebills</li>
+                  <li>Customer flows</li>
+                  <li>CRM and messaging</li>
+                  <li>Ads and server-side integrations</li>
+                </ul>
+              </dd>
+              <dt>One owner</dt>
+              <dd>CheckoutChamp, subscriptions, Klaviyo, Attentive, Triple Whale, AppLovin, SMTP, webhook flows and the frontend experience, handled as one implementation.</dd>
+            </dl>
+            <div class="pdp__buy">
+              <a class="btn btn--line" href="https://try.parmint.com/" target="_blank" rel="noopener">Visit live funnel <span aria-hidden="true">↗</span></a>
+              <a class="btn btn--text" href="#cart">Want one like it? See prices <span aria-hidden="true">↓</span></a>
+            </div>
+          </div>
         </article>
 
-        <article class="story story--pelsbarn reveal">
-          <figure class="pelsbarn-product"><img src="./assets/images/projects/pelsbarn/pelsbarn-custom-variants-pdp.png" alt="Pelsbarn custom product page with variant selection" loading="lazy" /></figure>
-          <div class="story__copy story__copy--pelsbarn">
-            <p class="case__number">05 / CHECKOUTCHAMP</p>
-            <h3>Pelsbarn</h3>
-            <p>CheckoutChamp funnels, custom PDP logic and subscription-based recurring-revenue flows.</p>
-            <a href="https://offer.pelsbarn.org/" target="_blank" rel="noopener">Visit live funnel ↗</a>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <!-- EXPERTISE -->
-    <section class="capabilities">
-      <div class="container">
-        <div class="capabilities__top reveal">
-          <p class="kicker">WHAT I ACTUALLY DO</p>
-          <h2>Useful where ecommerce gets <em>messy.</em></h2>
-        </div>
-        <div class="capability-list">
-          <article class="reveal"><span>01</span><h3>Storefront & frontend development</h3><p>Responsive Shopify, Shopify Plus and custom funnel interfaces built around conversion.</p></article>
-          <article class="reveal"><span>02</span><h3>CheckoutChamp & subscriptions</h3><p>Checkouts, order flows, upsells, rebills, portals, scripts and custom product logic.</p></article>
-          <article class="reveal"><span>03</span><h3>Tracking & attribution</h3><p>Pixels, postbacks, server-side events, Everflow, Google Ads and debugging data discrepancies.</p></article>
-          <article class="reveal"><span>04</span><h3>Integrations & retention</h3><p>Klaviyo, Attentive, SMTP, CRM, affiliate platforms and the glue between them.</p></article>
-        </div>
-      </div>
-    </section>
-
-    <!-- ABOUT -->
-    <section class="about" id="about">
-      <div class="container about__grid">
-        <div class="about__portrait reveal">
-          <img src="./assets/images/profile/muhammad-asad.jpg" alt="Muhammad Asad" loading="lazy" />
-          <div class="about__caption"><span>MUHAMMAD ASAD</span><span>REMOTE · ANY TIME ZONE</span></div>
-        </div>
-        <div class="about__copy reveal">
-          <p class="kicker">THE PERSON BEHIND THE BUILD</p>
-          <h2>Developer when that's the job. <em>Problem solver when it isn't.</em></h2>
-          <p>For the past three years I've worked across the technical side of DTC ecommerce — storefronts, funnels, checkout systems, subscriptions, integrations and tracking infrastructure.</p>
-          <p>I work independently for most projects and occasionally collaborate with my brother when a larger build needs additional development capacity.</p>
-          <blockquote>“Don't overcomplicate the solution. Build what works.”</blockquote>
-        </div>
-      </div>
-    </section>
-
-    <!-- CONTACT -->
-    <section class="contact" id="contact">
-      <div class="container">
-        <div class="contact__intro reveal">
-          <p class="kicker kicker--light">HAVE SOMETHING COMPLICATED?</p>
-          <h2>Bring me the <em>messy part.</em></h2>
-          <p>A funnel to launch, a checkout to rebuild, tracking numbers that don't make sense — or something sufficiently weird that you're not sure who to hire for it.</p>
+        <!-- More in the collection -->
+        <div class="sec-sub rv">
+          <p class="kicker">More in this collection</p>
+          <h3 class="h-lg">Different problems. <em>Different shapes.</em></h3>
         </div>
 
-        <div class="contact-options reveal">
-          <a class="contact-option contact-option--primary" href="mailto:asadshahidch01@gmail.com?subject=Project%20inquiry">
-            <span class="contact-option__index">01</span>
-            <div><small>EMAIL</small><strong>Tell me what you're building.</strong><span>Project briefs, partnerships & ongoing technical work · asadshahidch01@gmail.com</span></div>
-            <b>↗</b>
+        <div class="shelf">
+          <article class="card glow rv" data-pdp>
+            <a class="card__stage" href="./assets/images/projects/mydermadream/mdd-funnel-map.png" target="_blank" rel="noopener" data-stage>
+              <img src="./assets/images/projects/mydermadream/mdd-funnel-map.png" alt="MyDermaDream affiliate funnel map" width="2428" height="1064" loading="lazy" />
+            </a>
+            <div class="card__info">
+              <p class="sku">Build 03 · Affiliate infrastructure</p>
+              <h3 class="card__name">MyDermaDream</h3>
+              <p>Affiliate funnel management, landing pages, checkouts, upsells, Everflow attribution and Converge tracking across acquisition campaigns.</p>
+              <a class="btn btn--line btn--sm" href="https://www.mydermadream.com/" target="_blank" rel="noopener">Visit live site <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <article class="card glow rv" data-pdp>
+            <a class="card__stage" href="./assets/images/projects/purelia/purelia-performance-dashboard.png" target="_blank" rel="noopener" data-stage>
+              <img src="./assets/images/projects/purelia/purelia-performance-dashboard.png" alt="Ecommerce performance dashboard showing traffic, orders and revenue" width="2047" height="789" loading="lazy" />
+            </a>
+            <div class="pdp__thumbs pdp__thumbs--sm">
+              <a href="./assets/images/projects/purelia/purelia-performance-dashboard.png" aria-current="true" data-alt="Ecommerce performance dashboard showing traffic, orders and revenue"><img src="./assets/images/projects/purelia/purelia-performance-dashboard.png" alt="Performance context" loading="lazy" /></a>
+              <a href="./assets/images/projects/purelia/purelia-funnel-map.png" data-alt="Purelia funnel map"><img src="./assets/images/projects/purelia/purelia-funnel-map.png" alt="Funnel map" loading="lazy" /></a>
+            </div>
+            <div class="card__info">
+              <p class="sku">Build 04 · JFM Ventures</p>
+              <h3 class="card__name">Purelia</h3>
+              <p>Shopify store management, funnel development and ongoing CRO experimentation for JFM Ventures, with current focus on Purelia.</p>
+              <a class="btn btn--line btn--sm" href="https://officialpurelia.com/" target="_blank" rel="noopener">Visit live site <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <article class="card glow rv" data-pdp>
+            <a class="card__stage" href="./assets/images/projects/pelsbarn/pelsbarn-custom-variants-pdp.png" target="_blank" rel="noopener" data-stage>
+              <img src="./assets/images/projects/pelsbarn/pelsbarn-custom-variants-pdp.png" alt="Pelsbarn custom product page with variant selection" width="1427" height="1285" loading="lazy" />
+            </a>
+            <div class="card__info">
+              <p class="sku">Build 05 · CheckoutChamp</p>
+              <h3 class="card__name">Pelsbarn</h3>
+              <p>CheckoutChamp funnels, custom PDP logic and subscription-based recurring-revenue flows.</p>
+              <a class="btn btn--line btn--sm" href="https://offer.pelsbarn.org/" target="_blank" rel="noopener">Visit live funnel <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+        </div>
+
+        <!-- Receipts -->
+        <div class="sec-sub sec-sub--receipts rv">
+          <p class="kicker">Receipts</p>
+          <h3 class="h-lg">What the work <em>did.</em></h3>
+          <p class="muted">Client names are left out on purpose. A reference is available on request.</p>
+        </div>
+
+        <div class="receipts">
+          <article class="slip rv">
+            <p class="slip__top"><span>Result 01</span><span>Beauty brand</span></p>
+            <p class="slip__fig">$20M</p>
+            <p class="slip__lbl">First-year sales</p>
+            <p class="slip__txt">Ran development and conversion work for a beauty brand from launch. The store passed 280,000 orders and $20M in sales in its first year.</p>
+          </article>
+          <article class="slip rv">
+            <p class="slip__top"><span>Result 02</span><span>CheckoutChamp</span></p>
+            <p class="slip__fig">0 to live</p>
+            <p class="slip__lbl">Complete setup</p>
+            <p class="slip__txt">Built a complete CheckoutChamp setup from scratch for a brand doing millions in monthly revenue: funnels, subscriptions, rebills, CRM, messaging and server-side tracking.</p>
+          </article>
+          <article class="slip rv">
+            <p class="slip__top"><span>Result 03</span><span>Cart guard</span></p>
+            <p class="slip__fig">129</p>
+            <p class="slip__lbl">Orders caught</p>
+            <p class="slip__txt">Found a cart bug that was letting free-gift-only orders through (129 orders in about five weeks) and built a guard that stopped it.</p>
+          </article>
+          <article class="slip rv">
+            <p class="slip__top"><span>Result 04</span><span>Split tests</span></p>
+            <p class="slip__fig slip__fig--txt">Cash, not clicks</p>
+            <p class="slip__lbl">Split-test reporting</p>
+            <p class="slip__txt">Built split-test reporting that compares upsell take rate and payment approval rate by bundle, so winners are picked on collected money, not clicks.</p>
+          </article>
+          <article class="slip rv">
+            <p class="slip__top"><span>Result 05</span><span>Funnel audit</span></p>
+            <p class="slip__fig">18 pages</p>
+            <p class="slip__lbl">Affiliate funnel</p>
+            <p class="slip__txt">Audited an 18-page affiliate funnel and delivered a prioritised fix list: routing risks, duplicate live pages, tracking gaps, mobile layout.</p>
+          </article>
+          <a class="slip slip--link rv" href="./proof/index.html">
+            <p class="slip__top"><span>Copy</span><span>One page</span></p>
+            <p class="slip__fig slip__fig--txt">The proof sheet</p>
+            <p class="slip__txt">All five results on one page, to read or pass on.</p>
+            <p class="slip__go">Open it <span aria-hidden="true">↗</span></p>
           </a>
-          <div class="contact-options__secondary">
-            <a class="contact-option contact-option--secondary" href="https://www.linkedin.com/in/muhammad-asad-109b6b1b6" target="_blank" rel="noopener">
-              <span class="contact-option__index">02</span>
-              <div><small>LINKEDIN</small><strong>Connect professionally</strong><span>Experience, network & updates</span></div>
-              <b>↗</b>
-            </a>
-            <a class="contact-option contact-option--secondary" href="https://wa.me/923434335875?text=Hi%20Asad%2C%20I%20came%20across%20your%20portfolio%20and%20wanted%20to%20discuss%20a%20project." target="_blank" rel="noopener">
-              <span class="contact-option__index">03</span>
-              <div><small>WHATSAPP</small><strong>Start with a quick hello</strong><span>+92 343 4335875</span></div>
-              <b>↗</b>
-            </a>
-          </div>
-        </div>
-
-        <div class="contact__footer">
-          <span>Remote · Any time zone · Working globally</span>
-          <span>© <span id="current-year"></span> Muhammad Asad</span>
         </div>
       </div>
     </section>
+
+    <div class="wire" data-wire aria-hidden="true"><i></i><span>add to cart</span></div>
+
+    <!-- ============ 04 CART ============ -->
+    <section class="step step--cart" id="cart" data-name="Cart">
+      <p class="step__tab"><b>04</b><span>Cart</span><i>three fixed prices</i></p>
+      <div class="step__page cartp">
+
+        <div class="sec-head rv">
+          <p class="kicker">Fixed-price work</p>
+          <h2 class="h-xl">Know the price <em>before we talk.</em></h2>
+          <p class="muted">Three jobs I do often enough to put a price on. Add what you need. Nothing is charged on this page.</p>
+        </div>
+
+        <div class="cartp__grid">
+          <div class="offers">
+
+            <article class="offer glow rv" data-offer="check" data-name="Funnel check" data-price="295">
+              <div class="offer__art" aria-hidden="true">
+                <svg viewBox="0 0 120 120"><g fill="none" stroke="currentColor" stroke-width="2"><rect x="10" y="44" width="22" height="30" rx="3"/><rect x="49" y="44" width="22" height="30" rx="3"/><rect x="88" y="44" width="22" height="30" rx="3"/><path d="M32 59h17M71 59h17"/></g><circle class="a" cx="60" cy="59" r="22" fill="none" stroke-width="3"/><path class="a" d="M76 75l14 14" fill="none" stroke-width="4" stroke-linecap="round"/></svg>
+              </div>
+              <div class="offer__main">
+                <p class="sku">Offer 01 · Start here</p>
+                <h3>Funnel check</h3>
+                <p class="offer__what">I go through one of your funnels end to end, on phone and desktop. You get the list in 48 hours and I fix the top five.</p>
+                <ul class="specs"><li>One funnel, end to end</li><li>Phone and desktop</li><li>The list in 48 hours</li><li>The top five fixed</li></ul>
+              </div>
+              <div class="offer__buy">
+                <p class="offer__price">$295</p>
+                <a class="btn btn--acid add" href="#checkout" data-add="check"><span data-add-label>Add to order</span></a>
+              </div>
+            </article>
+
+            <article class="offer glow rv" data-offer="page" data-name="One page built" data-price="450">
+              <div class="offer__art" aria-hidden="true">
+                <svg viewBox="0 0 120 120"><rect x="34" y="12" width="52" height="96" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M42 26h36M42 36h24" stroke="currentColor" stroke-width="2" fill="none"/><rect x="42" y="46" width="36" height="26" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><rect class="af" x="42" y="82" width="36" height="12" rx="6"/></svg>
+              </div>
+              <div class="offer__main">
+                <p class="sku">Offer 02</p>
+                <h3>One page built</h3>
+                <p class="offer__what">A landing page or a checkout page on CheckoutChamp, Shopify or Funnelish, built from your design or your copy.</p>
+                <ul class="specs"><li>CheckoutChamp, Shopify or Funnelish</li><li>Phone and desktop</li><li>5 working days</li><li>One round of changes</li></ul>
+              </div>
+              <div class="offer__buy">
+                <p class="offer__price">$450</p>
+                <a class="btn btn--acid add" href="#checkout" data-add="page"><span data-add-label>Add to order</span></a>
+              </div>
+            </article>
+
+            <article class="offer glow rv" data-offer="funnel" data-name="A whole funnel" data-price="1500">
+              <div class="offer__art" aria-hidden="true">
+                <svg viewBox="0 0 120 120"><g fill="none" stroke="currentColor" stroke-width="2"><rect x="6" y="14" width="24" height="32" rx="3"/><rect x="48" y="14" width="24" height="32" rx="3"/><rect x="90" y="14" width="24" height="32" rx="3"/><rect x="27" y="74" width="24" height="32" rx="3"/><rect x="69" y="74" width="24" height="32" rx="3"/></g><path class="a" d="M30 30h18M72 30h18M102 46v10q0 8-8 8H47q-8 0-8 8M51 90h18" fill="none" stroke-width="2.5"/></svg>
+              </div>
+              <div class="offer__main">
+                <p class="sku">Offer 03</p>
+                <h3>A whole funnel</h3>
+                <p class="offer__what">Landing page, checkout, up to two upsells and the thank-you page, with tracking.</p>
+                <ul class="specs"><li>Landing page and checkout</li><li>Up to two upsells and the thank-you page</li><li>Tracking included</li><li>10 working days</li><li>Two rounds of changes</li></ul>
+              </div>
+              <div class="offer__buy">
+                <p class="offer__price">$1,500</p>
+                <a class="btn btn--acid add" href="#checkout" data-add="funnel"><span data-add-label>Add to order</span></a>
+              </div>
+            </article>
+
+            <p class="terms rv"><b>Terms.</b> Half up front, half on handover. Tell me which funnel or page it is for when you write.</p>
+          </div>
+
+          <aside class="sum sum--side rv" data-sum aria-label="Your order">
+            <p class="sum__title">Your order <b data-count>0</b></p>
+            <ul class="sum__items" data-items>
+              <li class="sum__empty">Nothing picked yet. Add an offer, or skip the cart and just tell me what you need.</li>
+            </ul>
+            <dl class="sum__rows">
+              <div><dt>Subtotal</dt><dd data-total>$0</dd></div>
+              <div><dt>Delivery</dt><dd>Remote, any time zone</dd></div>
+              <div class="split"><dt>On start (half)</dt><dd data-half>$0</dd></div>
+              <div class="split"><dt>On handover (half)</dt><dd data-half>$0</dd></div>
+              <div class="sum__due"><dt>Due on this page</dt><dd>$0</dd></div>
+            </dl>
+            <a class="btn btn--acid btn--full" href="#checkout">Go to checkout <span aria-hidden="true">↓</span></a>
+            <p class="sum__fine">No card, no form. The checkout is an email or a WhatsApp message.</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <div class="wire" data-wire aria-hidden="true"><i></i><span>checkout</span></div>
+
+    <!-- ============ 05 CHECKOUT ============ -->
+    <section class="step step--checkout" id="checkout" data-name="Checkout">
+      <p class="step__tab"><b>05</b><span>Checkout</span><i>pay nothing now</i></p>
+      <div class="step__page co">
+        <div class="co__grid">
+          <div class="co__main">
+            <p class="co__crumbs rv" aria-hidden="true"><span>Cart</span><i>›</i><b>Contact</b><i>›</i><span>Thank you</span></p>
+            <h2 class="h-xl rv">Checkout. <em>Pay nothing now.</em></h2>
+            <p class="muted rv">This is where a card form would be. There isn't one. Placing the order just opens a message to me with your picks filled in.</p>
+
+            <div class="express rv">
+              <p class="express__label"><span>Express checkout</span></p>
+              <div class="express__btns">
+                <a class="btn btn--acid btn--big" href="mailto:asadshahidch01@gmail.com?subject=Project%20inquiry" data-mail>
+                  <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m4 7 8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  <span>Place order by email</span>
+                </a>
+                <a class="btn btn--wa btn--big" href="https://wa.me/923434335875?text=Hi%20Asad%2C%20I%20came%20across%20your%20portfolio%20and%20wanted%20to%20discuss%20a%20project." target="_blank" rel="noopener" data-wa>
+                  <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 3.5a8.5 8.5 0 0 0-7.3 12.8L3.5 20.5l4.3-1.1A8.5 8.5 0 1 0 12 3.5Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9 8.5c-.6 1.6.2 3.300 1.700 4.800s3.200 2.300 4.800 1.700l-.9-1.600-1.400.4c-.8-.3-1.800-1.300-2.100-2.100l.4-1.400L9.900 9.400Z" fill="currentColor"/></svg>
+                  <span>Place order on WhatsApp</span>
+                </a>
+              </div>
+              <p class="express__or"><span>or</span></p>
+              <a class="btn btn--line btn--full" href="https://www.linkedin.com/in/muhammad-asad-109b6b1b6" target="_blank" rel="noopener">Connect on LinkedIn first <span aria-hidden="true">↗</span></a>
+            </div>
+
+            <ol class="co__steps">
+              <li class="rv">
+                <span class="co__n">1</span>
+                <div><h3>Contact</h3><p>You write to me. <a href="mailto:asadshahidch01@gmail.com">asadshahidch01@gmail.com</a> or WhatsApp <a href="https://wa.me/923434335875" target="_blank" rel="noopener">+92 343 4335875</a>.</p></div>
+              </li>
+              <li class="rv">
+                <span class="co__n">2</span>
+                <div><h3>Delivery</h3><p>Remote, any time zone. <span data-delivery>48 hours for a funnel check, 5 working days for one page, 10 working days for a whole funnel.</span></p></div>
+              </li>
+              <li class="rv">
+                <span class="co__n">3</span>
+                <div><h3>Payment</h3><p>Nothing here. Half up front when we start, half on handover.</p></div>
+              </li>
+            </ol>
+
+            <div class="msg rv">
+              <p class="msg__head"><span>The message it opens with</span><i data-msg-to>To: asadshahidch01@gmail.com</i></p>
+              <pre class="msg__body" data-msg>Hi Asad, I came across your portfolio and wanted to discuss a project.</pre>
+            </div>
+          </div>
+
+          <aside class="sum sum--co rv" data-sum aria-label="Order summary">
+            <p class="sum__title">Order summary <b data-count>0</b></p>
+            <ul class="sum__items" data-items>
+              <li class="sum__empty">Nothing picked yet. That is fine: the buttons still work and you can tell me what you need in your own words. <a href="#cart">Back to the cart ↑</a></li>
+            </ul>
+            <dl class="sum__rows">
+              <div><dt>Subtotal</dt><dd data-total>$0</dd></div>
+              <div><dt>Delivery</dt><dd>Remote, any time zone</dd></div>
+              <div class="split"><dt>On start (half)</dt><dd data-half>$0</dd></div>
+              <div class="split"><dt>On handover (half)</dt><dd data-half>$0</dd></div>
+              <div class="sum__due"><dt>Due now</dt><dd>$0</dd></div>
+            </dl>
+            <p class="sum__fine">No card fields on this page. Nothing is stored or sent until you press send in your own mail or WhatsApp.</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <div class="wire" data-wire aria-hidden="true"><i></i><span>order placed</span></div>
+
+    <!-- ============ 06 UPSELL ============ -->
+    <section class="step step--upsell" id="upsell" data-name="Upsell">
+      <p class="step__tab"><b>06</b><span>Upsell</span><i>one click, costs nothing</i></p>
+      <div class="step__page up">
+        <p class="up__flag rv">Wait. One more thing before the thank-you page.</p>
+        <h2 class="h-xxl rv">Add the proof sheet <em>for $0?</em></h2>
+        <p class="lead up__lead rv">Every funnel I build has a page like this one. Mine is honest about it: no timer, no "only today". It will be here tomorrow too.</p>
+
+        <div class="up__grid">
+          <article class="up__card up__card--main glow rv">
+            <div class="up__sheet" aria-hidden="true">
+              <span></span><span></span><span></span><span></span><span></span>
+              <b>PDF</b>
+            </div>
+            <div>
+              <p class="sku">One-click upsell</p>
+              <h3>The one-page proof sheet</h3>
+              <p>Five results on one page. Easy to pass to a partner or whoever signs off.</p>
+              <p class="up__price"><b>$0</b><span>added to nothing</span></p>
+              <div class="up__btns">
+                <a class="btn btn--acid btn--big" href="./proof/Muhammad_Asad_proof.pdf" target="_blank" rel="noopener">Yes, open the PDF <span aria-hidden="true">↗</span></a>
+                <a class="btn btn--line" href="./proof/index.html">Read it as a page</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="up__card glow rv">
+            <p class="sku">Downsell</p>
+            <h3>Not ready for a fixed price?</h3>
+            <p>Send me one ticket or one page. I'll do a short paid trial task so you can judge the work before committing.</p>
+            <a class="btn btn--line" href="mailto:asadshahidch01@gmail.com?subject=Trial%20task">Send one ticket <span aria-hidden="true">↗</span></a>
+          </article>
+
+          <article class="up__card glow rv">
+            <p class="sku">Not on the menu</p>
+            <h3>Bring me the messy part.</h3>
+            <p>A funnel to launch, a checkout to rebuild, tracking numbers that don't make sense, or something weird enough that you're not sure who to hire for it.</p>
+            <a class="btn btn--line" href="mailto:asadshahidch01@gmail.com?subject=Project%20inquiry">Tell me what you're building <span aria-hidden="true">↗</span></a>
+          </article>
+        </div>
+
+        <p class="up__no rv"><a href="#thanks">No thanks, take me to the thank-you page</a></p>
+      </div>
+    </section>
+
+    <div class="wire" data-wire aria-hidden="true"><i></i><span>yes or no</span></div>
+
+    <!-- ============ 07 THANK YOU ============ -->
+    <footer class="step step--ty" id="thanks" data-name="Thank you">
+      <p class="step__tab"><b>07</b><span>Thank-you page</span><i>order confirmation</i></p>
+      <div class="step__page ty">
+        <div class="ty__grid">
+          <div class="ty__main">
+            <span class="ty__check rv" aria-hidden="true"><svg viewBox="0 0 48 48" width="34" height="34"><path d="M12 25l8 8 16-18" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            <h2 class="h-xxl rv">Thank you. <em>That was the whole funnel.</em></h2>
+            <p class="lead rv">Ad, landing page, proof, cart, checkout, upsell, and this. Seven pages that hand you from one to the next without losing you. That is the job I do for DTC brands.</p>
+
+            <ol class="ty__trail rv" aria-label="The steps you went through">
+              <li><b>01</b>Ad</li><li><b>02</b>Landing</li><li><b>03</b>Proof</li><li><b>04</b>Cart</li><li><b>05</b>Checkout</li><li><b>06</b>Upsell</li><li class="on"><b>07</b>Thank you</li>
+            </ol>
+          </div>
+
+          <aside class="conf rv" aria-label="Order confirmation">
+            <p class="conf__head"><span>Order confirmation</span><b data-status>Not placed yet</b></p>
+            <ul class="conf__items" data-conf-items>
+              <li>No offers picked yet. The buttons below still open a plain message to me.</li>
+            </ul>
+            <p class="conf__total"><span>Total</span><b data-total>$0</b></p>
+            <p class="conf__note">Nothing was charged and nothing was sent from this page. To make it real, send the message.</p>
+            <div class="conf__btns">
+              <a class="btn btn--acid btn--full" href="mailto:asadshahidch01@gmail.com?subject=Project%20inquiry" data-mail>Email me</a>
+              <a class="btn btn--wa btn--full" href="https://wa.me/923434335875?text=Hi%20Asad%2C%20I%20came%20across%20your%20portfolio%20and%20wanted%20to%20discuss%20a%20project." target="_blank" rel="noopener" data-wa>WhatsApp me</a>
+            </div>
+          </aside>
+        </div>
+
+        <ul class="ty__links">
+          <li><a href="mailto:asadshahidch01@gmail.com"><small>Email</small><span>asadshahidch01@gmail.com</span><i aria-hidden="true">↗</i></a></li>
+          <li><a href="https://wa.me/923434335875" target="_blank" rel="noopener"><small>WhatsApp</small><span>+92 343 4335875</span><i aria-hidden="true">↗</i></a></li>
+          <li><a href="https://www.linkedin.com/in/muhammad-asad-109b6b1b6" target="_blank" rel="noopener"><small>LinkedIn</small><span>muhammad-asad-109b6b1b6</span><i aria-hidden="true">↗</i></a></li>
+          <li><a href="./proof/index.html"><small>Proof sheet</small><span>Five results, one page</span><i aria-hidden="true">↗</i></a></li>
+        </ul>
+
+        <div class="ty__foot">
+          <span>Remote · Any time zone · Working globally</span>
+          <a href="#ad">Back to the ad <span aria-hidden="true">↑</span></a>
+          <span>© 2026 Muhammad Asad</span>
+        </div>
+      </div>
+    </footer>
   </main>
 
-  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
-  <script src="./js/animations.js"></script>
-  <script src="./js/main.js"></script>
+  <!-- Phone: order bar that expands into a sheet (filled in by the script) -->
+  <div class="obar" data-obar hidden>
+    <div class="obar__sheet" id="obar-sheet" data-obar-sheet></div>
+    <div class="obar__row">
+      <button class="obar__toggle" type="button" aria-expanded="false" aria-controls="obar-sheet" data-obar-toggle>
+        <span class="obar__ico"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M6 8h12l-1 12H7L6 8Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg><b data-count>0</b></span>
+        <span class="obar__txt"><small>Your order</small><b data-total>$0</b></span>
+        <svg class="obar__chev" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="m6 15 6-6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+      <a class="btn btn--acid obar__go" href="#checkout">Checkout</a>
+    </div>
+  </div>
+  <div class="obar__shade" data-obar-shade hidden></div>
+
+  <script src="./js/site.js" defer></script>
 </body>
 </html>
