@@ -719,7 +719,7 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 .more .box dd:last-child { border-bottom: 0; }
 .offer .add.btn--line { border-color: var(--line2); }
 .offer.is-in .add.btn--line { border-color: var(--acid); }
-@media (max-width: 999px) { .card__stage img { aspect-ratio: auto; height: auto; } }
+@media (max-width: 999px) { .card__stage img { aspect-ratio: auto 16 / 10; height: auto; } }
 html.has-badge .obar__row { padding-bottom: calc(64px + env(safe-area-inset-bottom)); }
 html.has-badge .step:last-of-type, html.has-badge footer { padding-bottom: 64px; }
-.sum__empty a, main a[href^="mailto:"]:not(.btn):not([class]), main a[href^="https://wa.me"]:not(.btn):not([class]) { padding-block: 7px; }
+.sum__empty a, main a[href^="mailto:"]:not(.btn):not([class]), main a[href^="https://wa.me"]:not(.btn):not([class]) { padding-block: 10px; }
