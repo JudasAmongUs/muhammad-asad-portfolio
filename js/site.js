@@ -397,3 +397,18 @@
   render();
   onScroll();
 })();
+
+/* build details open on wide screens, fold on a phone; a host badge in the corner must not cover the order bar */
+(function () {
+  var wide = window.matchMedia('(min-width: 1000px)');
+  var set = function () { [].forEach.call(document.querySelectorAll('[data-more]'), function (d) { if (wide.matches) d.open = true; }); };
+  set(); if (wide.addEventListener) wide.addEventListener('change', set);
+  var n = 0, look = function () {
+    var hit = [].some.call(document.querySelectorAll('body > iframe, body > a, body > div'), function (e) {
+      if (e.closest('.obar') || !/netlify|nl-badge/i.test((e.id || '') + ' ' + (e.title || '') + ' ' + e.className)) return false;
+      var s = getComputedStyle(e); return s.position === 'fixed' && e.getBoundingClientRect().height > 0;
+    });
+    if (hit) document.documentElement.classList.add('has-badge'); else if (++n < 8) setTimeout(look, 700);
+  };
+  look();
+})();

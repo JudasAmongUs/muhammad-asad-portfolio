@@ -706,3 +706,20 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 @media (min-width: 1000px) { .pdp__stage img { aspect-ratio: 16 / 10; } }
 .pdp__thumbs--sm a { height: 44px; min-height: 44px; }
 @media (min-width: 1000px) { .pdp__thumbs:not(.pdp__thumbs--sm) a { min-height: 48px; } }
+
+/* 27 Dec: checked against the page rules. One offer stands out in the cart, build details fold, pictures fill their frames, the order bar clears a host badge. */
+.box--top dd:last-of-type { border-bottom: 0; }
+.more { border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.more summary { display: flex; align-items: center; justify-content: space-between; min-height: 48px; cursor: pointer; list-style: none; font: 500 11.5px/1 var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--mut); }
+.more summary::-webkit-details-marker { display: none; }
+.more summary::after { content: "+"; font: 400 20px/1 var(--body); color: var(--acid); transition: transform .3s var(--ease); }
+.more[open] summary::after { transform: rotate(45deg); }
+.more summary:hover { color: var(--ink); }
+.more .box { border-top: 0; }
+.more .box dd:last-child { border-bottom: 0; }
+.offer .add.btn--line { border-color: var(--line2); }
+.offer.is-in .add.btn--line { border-color: var(--acid); }
+@media (max-width: 999px) { .card__stage img { aspect-ratio: auto; height: auto; } }
+html.has-badge .obar__row { padding-bottom: calc(64px + env(safe-area-inset-bottom)); }
+html.has-badge .step:last-of-type, html.has-badge footer { padding-bottom: 64px; }
+.sum__empty a, main a[href^="mailto:"]:not(.btn):not([class]), main a[href^="https://wa.me"]:not(.btn):not([class]) { padding-block: 7px; }
